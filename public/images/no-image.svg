@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#f2f5ef"/>
+  <circle cx="320" cy="238" r="116" fill="#e1e9dc"/>
+  <path d="M254 205c-22-36-55-23-51 7 3 20 20 32 39 31m144-38c22-36 55-23 51 7-3 20-20 32-39 31M282 185c-19-41-54-33-49-3 4 22 21 34 42 33m83-30c19-41 54-33 49-3-4 22-21 34-42 33" fill="#75956d"/>
+  <path d="M246 260c0-50 32-86 74-86s74 36 74 86c0 44-33 69-74 69s-74-25-74-69" fill="#91ab87"/>
+  <circle cx="293" cy="246" r="7" fill="#354b36"/><circle cx="347" cy="246" r="7" fill="#354b36"/>
+  <path d="m312 263 8 7 8-7c-2 16-14 16-16 0m-24 17 24 7m40-7-24 7" fill="none" stroke="#354b36" stroke-linecap="round" stroke-width="5"/>
+  <text x="320" y="410" fill="#667963" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">MIONG PET SHOP</text>
+</svg>

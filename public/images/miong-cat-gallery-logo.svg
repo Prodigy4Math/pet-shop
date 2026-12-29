@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Miong Cat Gallery Batuphat</title>
+  <desc id="desc">Logo bulat hitam putih dengan ilustrasi kepala kucing.</desc>
+  <defs>
+    <path id="topArc" d="M 83,322 A 237,237 0 0,1 557,322"/>
+    <path id="bottomArc" d="M 124,375 A 211,211 0 0,0 516,375"/>
+  </defs>
+  <circle cx="320" cy="320" r="302" fill="#fff" stroke="#090909" stroke-width="8"/>
+  <circle cx="320" cy="320" r="248" fill="none" stroke="#090909" stroke-width="7"/>
+  <text fill="#090909" font-family="Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">MIONG CAT GALLERY</textPath>
+  </text>
+  <text fill="#090909" font-family="Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="8">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">BATUPHAT</textPath>
+  </text>
+  <g fill="#090909" transform="translate(74 368)">
+    <ellipse cx="0" cy="0" rx="11" ry="14"/><ellipse cx="20" cy="-13" rx="9" ry="12"/><ellipse cx="39" cy="-17" rx="9" ry="12"/><ellipse cx="56" cy="-7" rx="9" ry="12"/>
+    <path d="M8 17Q23 1 37 13Q50 24 41 38Q33 49 22 42Q11 53 2 42Q-5 31 8 17Z"/>
+  </g>
+  <g fill="#090909" transform="translate(510 368) scale(-1 1)">
+    <ellipse cx="0" cy="0" rx="11" ry="14"/><ellipse cx="20" cy="-13" rx="9" ry="12"/><ellipse cx="39" cy="-17" rx="9" ry="12"/><ellipse cx="56" cy="-7" rx="9" ry="12"/>
+    <path d="M8 17Q23 1 37 13Q50 24 41 38Q33 49 22 42Q11 53 2 42Q-5 31 8 17Z"/>
+  </g>
+  <g stroke="#090909" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M187 425Q153 355 176 270L198 194Q205 169 224 188L280 245Q321 232 359 248L420 190Q439 172 446 198L465 277Q483 343 450 408Q414 476 326 476Q231 476 187 425Z" fill="#090909"/>
+    <path d="M195 275Q194 223 214 204L259 254Q226 264 211 294Z" fill="#fff" stroke="none"/>
+    <path d="M382 254L433 205Q447 251 449 285Q426 265 394 272Z" fill="#fff" stroke="none"/>
+    <path d="M207 335Q231 291 285 292Q317 293 333 323Q344 343 336 375Q303 355 276 366Q242 379 210 366Z" fill="#fff" stroke="none"/>
+    <path d="M348 318Q378 292 415 305Q439 314 449 340Q438 375 410 398Q386 417 354 425Q371 398 365 372Q361 344 348 318Z" fill="#fff" stroke="none"/>
+    <path d="M234 389Q274 375 316 397Q340 410 354 438Q327 463 290 452Q255 444 234 419Z" fill="#fff" stroke="none"/>
+    <path d="M377 294Q386 281 400 289M386 338Q386 317 403 316Q420 318 417 338Q414 355 400 354Q387 351 386 338Z" fill="none"/>
+    <path d="M284 333Q285 307 306 308Q328 309 326 335Q323 356 305 355Q286 353 284 333Z" fill="none" stroke-width="10"/>
+    <path d="M341 372Q350 363 359 372Q354 383 347 384Q340 382 341 372Z" fill="#090909" stroke="none"/>
+    <path d="M350 384Q345 401 329 402M351 385Q359 401 374 398" fill="none" stroke-width="5"/>
+    <path d="M341 402Q312 411 291 404M361 403Q388 411 407 401M334 416Q308 423 291 418M369 417Q393 424 411 415" fill="none" stroke-width="3"/>
+    <path d="M240 294Q269 272 306 282M252 280Q279 260 307 269" fill="none" stroke-width="5"/>
+  </g>
+</svg>
