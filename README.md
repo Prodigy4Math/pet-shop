@@ -2,6 +2,8 @@
 
 Website e-commerce Laravel 13 untuk katalog produk hewan, akun pelanggan, keranjang, checkout, pelacakan pesanan, dan panel administrasi. Database memakai MySQL/MariaDB dan dapat dikelola melalui phpMyAdmin.
 
+Panduan penggunaan untuk pelanggan dan admin tersedia di [PANDUAN-PENGGUNA.md](PANDUAN-PENGGUNA.md).
+
 ## Kebutuhan
 
 - PHP 8.3 atau lebih baru dengan ekstensi `ctype`, `curl`, `dom`, `fileinfo`, `filter`, `hash`, `mbstring`, `openssl`, `pcre`, `PDO`, `pdo_mysql`, `session`, `tokenizer`, dan `xml`.
