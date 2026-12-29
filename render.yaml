@@ -1,0 +1,43 @@
+databases:
+  - name: pet-shop-miong-db
+    databaseName: pet_shop_miong
+    user: pet_shop_miong
+    plan: free
+
+services:
+  - type: web
+    name: pet-shop-miong
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: PORT
+        value: "10000"
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_URL
+        fromDatabase:
+          name: pet-shop-miong-db
+          property: connectionString
+      - key: SESSION_DRIVER
+        value: database
+      - key: CACHE_STORE
+        value: file
+      - key: MIONG_ADMIN_EMAIL
+        sync: false
+      - key: MIONG_ADMIN_PASSWORD
+        sync: false
+      - key: MIDTRANS_SERVER_KEY
+        sync: false
+      - key: MIDTRANS_CLIENT_KEY
+        sync: false
+      - key: MIDTRANS_IS_PRODUCTION
+        value: "false"

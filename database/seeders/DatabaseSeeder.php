@@ -6,30 +6,45 @@ use App\Models\Category;
 use App\Models\Product;
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        User::where('email', 'admin@miong.test')->delete();
+        if ($this->app->environment(['local', 'testing'])) {
+            User::updateOrCreate(
+                ['email' => 'admin1909@gmail.com'],
+                [
+                    'name' => 'Admin MIONG',
+                    'password' => '12345678',
+                    'role' => User::ROLE_ADMIN,
+                ]
+            );
 
-        User::updateOrCreate(
-            ['email' => 'admin1909@gmail.com'],
-            [
-                'name' => 'Admin MIONG',
-                'password' => '12345678',
-                'role' => User::ROLE_ADMIN,
-            ]
-        );
+            User::updateOrCreate(
+                ['email' => 'pelanggan@miong.test'],
+                [
+                    'name' => 'Pelanggan Contoh',
+                    'password' => 'password',
+                    'role' => User::ROLE_USER,
+                ]
+            );
+        } else {
+            $adminEmail = env('MIONG_ADMIN_EMAIL');
+            $adminPassword = env('MIONG_ADMIN_PASSWORD');
 
-        User::updateOrCreate(
-            ['email' => 'pelanggan@miong.test'],
-            [
-                'name' => 'Pelanggan Contoh',
-                'password' => 'password',
-                'role' => User::ROLE_USER,
-            ]
-        );
+            if (filled($adminEmail) && filled($adminPassword)) {
+                User::updateOrCreate(
+                    ['email' => $adminEmail],
+                    [
+                        'name' => 'Admin MIONG',
+                        'password' => Hash::make($adminPassword),
+                        'role' => User::ROLE_ADMIN,
+                    ]
+                );
+            }
+        }
 
         $categories = collect([
             'Makanan Kucing',
@@ -54,7 +69,7 @@ class DatabaseSeeder extends Seeder
         ];
 
         foreach ($products as [$categoryName, $name, $slug, $price, $stock, $weight, $description]) {
-            Product::updateOrCreate(
+            Product::firstOrCreate(
                 ['slug' => $slug],
                 [
                     'category_id' => $categories[$categoryName]->id,
